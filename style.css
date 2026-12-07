@@ -16,6 +16,7 @@ html, body {
     padding: 15px 0;
 }
 
+
 .navbar-brand {
     color: white;
     font-weight: bold;
@@ -37,6 +38,22 @@ html, body {
     color: white;
     font-weight: bold;
     text-decoration: underline;
+}
+
+/* Space out navigation links */
+.navbar .nav-link {
+    padding: 8px 12px !important;
+    border-radius: 5px;
+}
+
+.navbar .nav-link:hover {
+    background-color: #003b73;
+}
+
+/* Dropdown links */
+.dropdown-menu {
+    border: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
 }
 
 main {
